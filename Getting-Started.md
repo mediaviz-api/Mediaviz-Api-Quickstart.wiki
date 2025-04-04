@@ -312,7 +312,9 @@ Now you’re all set for launch.
 This command will start the upload and run initial analysis on your photos:  
 <code>python main.py</code>
 
-![][image3]
+![][ima
+<img width="857" alt="Screenshot_2025-04-04_at_12 13 25_AM" src="https://github.com/user-attachments/assets/876b2151-cd4c-4e7d-bd9e-06135c9201b3" />
+ge3]
 
 You should see an output message—“Upload successful”—for each photo in the folder you’ve provided.
 
