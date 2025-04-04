@@ -34,7 +34,7 @@ This documentation includes the following sections:
 
 - [**Key Concepts**](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Key-Concepts): an explanation of terms used on the MediaViz platform
 
-- [**Reference**](#): the API specification
+- [**Reference**](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/REFERENCE): the API specification
 
 <br/>
 
@@ -58,7 +58,7 @@ It provides core functionality to perform tasks, such as:
 
 There are many more advanced tasks you can perform on your media. For a
 complete list of available endpoints, jump to our [API
-Reference](#).
+Reference](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/REFERENCE).
 
 <br/>
 
