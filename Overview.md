@@ -26,7 +26,7 @@ immediately searchable.
 
 ### Getting Started
 
-Is this your first time? Jump to our [[Getting Started]](#)
+Is this your first time? Jump to our [Getting Started](#)
 guide for quick examples on how you can upload photos for automatic
 tagging and AI curation with the MediaViz platform.
 
@@ -34,13 +34,13 @@ tagging and AI curation with the MediaViz platform.
 
 This documentation includes the following sections:
 
-- [**[Getting Started]**](#): step-by-step examples of how
+- [**Getting Started**](#): step-by-step examples of how
   > to get up and running
 
-- [**[Key Concepts]**](#): an explanation of terms used on
+- [**Key Concepts**](#): an explanation of terms used on
   > the MediaViz platform
 
-- [**[Reference]**](#): the API specification
+- [**Reference**](#): the API specification
 
 ### API Reference
 
@@ -61,8 +61,8 @@ It provides core functionality to perform tasks, such as:
 - Search photos by visual content.
 
 There are many more advanced tasks you can perform on your media. For a
-complete list of available endpoints, jump to our [[API
-Reference]](#).
+complete list of available endpoints, jump to our [API
+Reference](#).
 
 ### Support
 
@@ -70,15 +70,15 @@ We're here for you. Whether you need assistance with onboarding, API
 documentation, or just someone to troubleshoot an issue, our team is
 ready to help.
 
-For general questions, please read [[our
-FAQ]](https://mediaviz.ai/faq/).
+For general questions, please read [our
+FAQ](https://mediaviz.ai/faq/).
 
-For technical assistance, please [[contact
-us]](https://mediaviz.ai/contact-us/) or [[submit a helpdesk
-ticket]](https://mediavizai.freshdesk.com/support/tickets/new?ticket_form=report_an_issue).
+For technical assistance, please [contact
+us](https://mediaviz.ai/contact-us/) or [submit a helpdesk
+ticket](https://mediavizai.freshdesk.com/support/tickets/new?ticket_form=report_an_issue).
 
 ### Legal
 
-By using the MediaViz API, you agree to accept the [[MediaViz Terms of
-Service]](https://mediaviz.ai/terms-of-service/).
+By using the MediaViz API, you agree to accept the [MediaViz Terms of
+Service](https://mediaviz.ai/terms-of-service/).
 
