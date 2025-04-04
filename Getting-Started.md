@@ -149,7 +149,8 @@ But before you can upload photos, you’ll need to create a new Collection (proj
 
 A **Collection** on our platform refers to a container that represents a single photo collection. **Collections contain photos and belong to system users.**
 
-## ![][image1]
+
+## ![][<img width="1407" alt="Screenshot_2025-04-04_at_1 29 01_AM" src="https://github.com/user-attachments/assets/b29fc8cd-b092-4467-9a99-61afb3aacad2" />]
 
 **Typically, API calls (retrieving photos, running AI models, and so on) will be performed at the Collection level.** 
 
@@ -298,7 +299,7 @@ MEDIAVIZ_COMPANY_ID=8113
 FOLDER_NAME=testpics
 ```
 
-![][image2]
+![][<img width="856" alt="Screenshot_2025-04-04_at_12 13 53_AM" src="https://github.com/user-attachments/assets/c446030d-0d36-4895-8d38-02010c9e3540" />]
 
 **5\. Select which AI model(s) to run on your uploaded photos.** 
 
@@ -312,9 +313,7 @@ Now you’re all set for launch.
 This command will start the upload and run initial analysis on your photos:  
 <code>python main.py</code>
 
-![][ima
-<img width="857" alt="Screenshot_2025-04-04_at_12 13 25_AM" src="https://github.com/user-attachments/assets/876b2151-cd4c-4e7d-bd9e-06135c9201b3" />
-ge3]
+![][<img width="857" alt="Screenshot_2025-04-04_at_12 13 25_AM" src="https://github.com/user-attachments/assets/876b2151-cd4c-4e7d-bd9e-06135c9201b3" />]
 
 You should see an output message—“Upload successful”—for each photo in the folder you’ve provided.
 
