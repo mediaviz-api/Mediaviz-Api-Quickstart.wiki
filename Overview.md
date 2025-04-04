@@ -1,4 +1,3 @@
-# Overview
 
 Curate Your Media Faster With MediaViz AI 🚀
 
