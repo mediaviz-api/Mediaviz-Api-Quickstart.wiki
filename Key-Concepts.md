@@ -1,4 +1,3 @@
-# Key Concepts
 ## Album
 Whereas a Collection refers to a set of all photos uploaded by a user, an Album on our platform refers to a curated subset of photos in a Collection. A single  can contain many albums that are automatically created by MediaViz AI.
 
