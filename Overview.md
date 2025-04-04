@@ -20,7 +20,7 @@ immediately searchable.
 
 ### Getting Started
 
-Is this your first time? Jump to our [Getting Started](#)
+Is this your first time? Jump to our [Getting Started](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Getting-Started)
 guide for quick examples on how you can upload photos for automatic
 tagging and AI curation with the MediaViz platform.
 
@@ -30,7 +30,7 @@ tagging and AI curation with the MediaViz platform.
 
 This documentation includes the following sections:
 
-- [**Getting Started**](#): step-by-step examples of how to get up and running
+- [**Getting Started**](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Getting-Started): step-by-step examples of how to get up and running
 
 - [**Key Concepts**](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Key-Concepts): an explanation of terms used on the MediaViz platform
 
