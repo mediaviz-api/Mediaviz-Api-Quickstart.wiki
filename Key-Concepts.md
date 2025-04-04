@@ -163,14 +163,6 @@ json = {
     "mimetype": mime_type
 }
 ```
-file_name = path.basename(file_path)
-mime_type, _ = mimetypes.guess_type(file_name)
-json = {
-"file_content": base64_content,
-"filename": file_name,
-"mimetype": mime_type
-}
-
 
 
 ## Photo Metadata
