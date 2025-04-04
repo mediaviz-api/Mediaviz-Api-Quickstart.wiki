@@ -398,7 +398,7 @@ curl -X 'GET' \
 
 ### Assign Evidence Scores to Photos
 
-**Note**: You may only initiate a Request Evidence model run after the Similarity Detection model run is complete (see previous section). [View the run status](#), and check if the response == 1.
+>**Note**: You may only initiate a Request Evidence model run after the Similarity Detection model run is complete (see previous section). [View the run status](#), and check if the response == 1.
 
 Next, let’s use MediaViz AI to curate the [Top Photos](#) from our Collection. 
 
@@ -667,7 +667,7 @@ curl -X 'GET' \
 ```
 
 To view which photo ID curated as Best corresponds to which file you’ve uploaded, call **Get Photo from Collection**.  
-(GET /api/v1/photos/{table_name}/{photo_id})
+<code>GET /api/v1/photos/{table_name}/{photo_id}</code>
 
 To follow our example, you’ll need to: 
 
