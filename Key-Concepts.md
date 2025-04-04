@@ -125,7 +125,7 @@ Or, perhaps the analysis task only requires labeling of images to ensure they ha
 ### Model Run Options via the MediaViz API
 **Selecting which model(s) to run on a collection is required when uploading photos to the MediaViz platform. These two actions are tied together to align with the goal of processing media at the Collection level.**
 
-To run models, developers can make API calls to endpoints in the [Collection section of our API Reference](https://docs.google.com/document/d/1DKtxxICs75aSbD947Sn_9_mkHjy03iafZ41gJkFyCI8/edit#).
+To run models, developers can make API calls to endpoints in the [Collection section of our API Reference](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/REFERENCE#project).
 
 
 ## Photo
@@ -133,9 +133,9 @@ A **Photo** on our platform is defined as any single multimedia image, whether i
 
 Requests made on individual photos include the ability to ask for predefined organized photo folders of like subject matter within a Collection, the ability to add photos to a project, the ability to add photos to a folder, the ability to run AI models to analyze the photos. In addition, it includes a full set of photo management functions, including reading and altering metadata, deleting photos, and getting photo status.
 
-The [Photo endpoints in our API Reference](https://docs.google.com/document/d/1DKtxxICs75aSbD947Sn_9_mkHjy03iafZ41gJkFyCI8/edit#) details how a developer can create, edit, alter, delete, and query for the details about a range of photo-centric features on the MediaViz Platform.
+The [Photo endpoints in our API Reference](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/REFERENCE#project) details how a developer can create, edit, alter, delete, and query for the details about a range of photo-centric features on the MediaViz Platform.
 
-Individual photos exist as part of [Collections](), and developers should note that many calls will occur at the Collection level.
+Individual photos exist as part of [Collections](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/REFERENCE#project), and developers should note that many calls will occur at the Collection level.
 
 
 
