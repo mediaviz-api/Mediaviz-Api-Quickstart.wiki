@@ -75,7 +75,6 @@ curl -X 'POST' \
   'https://dev.api.mediaviz.ai/api/v1/users/new_company' \
   -H 'accept: application/json' \
   -H 'Content-Type: application/json' \
-
   -d '{  
     "user": {  
         "name": "John Smith",  
