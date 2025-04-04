@@ -1026,5 +1026,5 @@ curl -X 'GET' \
 
 ## What’s Next?
 
-* Check out [Key Concepts](#) to understand terms commonly used in our API documentation and for working on our platform.  
+* Check out [Key Concepts](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Key-Concepts) to understand terms commonly used in our API documentation and for working on our platform.  
 * If you’re ready to experience the full power of MediaViz AI, dive into our full [API Reference](#) to see what other exciting automations you can perform with your media.
