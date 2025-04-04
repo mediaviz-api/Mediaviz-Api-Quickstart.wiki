@@ -93,7 +93,7 @@ The **evidence score** refers to a numerical score assigned to an individual pho
 
 Our platform has the patented ability to assign a machine readable score inferring the meaningfulness and aesthetic qualities of any image in a Collection.
 
-The evidence score is useful, for instance, when determining the [Top Photos]() in a collection.
+The evidence score is useful, for instance, when determining the [Top Photos](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Key-Concepts#top-photos) in a collection.
 
 ## Model
 A **model** refers to AI analytics run on photos uploaded to a Collection. The MediaViz platform offers different models for different use cases.
@@ -179,7 +179,7 @@ Users can run the **Similarity Detection** model to identify the level of simila
 
 Users can fine-tune the Similarity Detection level when running this model. The level can be set to filter for photos that may be near-duplicates, high similarity in subject matter, or more broadly, similar in nature.
 
-Running Similarity Detection is a prerequisite before running an Evidence model on a Collection. This order of operation ensures that curating for [Top Photos]() in a Collection won’t pull in duplicates.
+Running Similarity Detection is a prerequisite before running an Evidence model on a Collection. This order of operation ensures that curating for [Top Photos](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Key-Concepts#top-photos) in a Collection won’t pull in duplicates.
 
 
 ## Photo Status
