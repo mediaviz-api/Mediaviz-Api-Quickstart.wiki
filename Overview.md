@@ -33,7 +33,7 @@ This documentation includes the following sections:
 
 - [**Getting Started**](#): step-by-step examples of how to get up and running
 
-- [**Key Concepts**](#): an explanation of terms used on the MediaViz platform
+- [**Key Concepts**](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Key-Concepts): an explanation of terms used on the MediaViz platform
 
 - [**Reference**](#): the API specification
 
