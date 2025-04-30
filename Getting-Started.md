@@ -280,7 +280,7 @@ Replace the variables in brackets [ ] with your details, as outlined in the tabl
 
 | Placeholder           | Description                                                                                                          |
 |-----------------------|----------------------------------------------------------------------------------------------------------------------|
-| `[upload_URL]`        | `https://6u81av3sdl.execute-api.us-east-2.amazonaws.com/v1/upload`                                                   |
+| `[upload_URL]`        | `https://o0q89ubv0j.execute-api.us-east-2.amazonaws.com/v1/upload`                                                   |
 | `[project_table_name]`| The unique Collection identifier. This identifier was returned by the API when you created a collection earlier. (e.g., *z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd*) |
 | `[refresh_token]`     | Your user’s authentication token.                                                                                    |
 | `[user_id]`           | Your user’s unique identifier.                                                                                       |
@@ -291,7 +291,7 @@ Replace the variables in brackets [ ] with your details, as outlined in the tabl
 Here’s an example of an **.env file** used to upload photos: 
 
 ```bash
-MEDIAVIZ_PHOTO_UPLOAD_URL=https://6u81av3sdl.execute-api.us-east-2.amazonaws.com/v1/upload  
+MEDIAVIZ_PHOTO_UPLOAD_URL=https://o0q89ubv0j.execute-api.us-east-2.amazonaws.com/v1/upload  
 MEDIAVIZ_BUCKET_NAME=z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd  
 MEDIAVIZ_API_REFRESH_TOKEN=eyJ0eXAiOiJKV1QiLCJhbGciOiJIPzI1NiJ8.eyJ1c2VyX2lkIjo4NTA3LCJleHAiOjE3NDYwNDE2Nzl6.EfC5Yp-5uZyFBXsnwKcgsvnAPLqrFdUyE52h9bcOgEI  
 MEDIAVIZ_USER_ID=8507  
