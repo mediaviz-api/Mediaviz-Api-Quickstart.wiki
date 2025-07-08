@@ -369,7 +369,7 @@ The first step will run [similarity detection](#) to weed out photos that are du
 First, let’s remove photos from our Collection that are near duplicates. 
 
 To run a similarity detection, call **Request Collection Similarity**.   
-<code>GET /api/v1/projects_similarity/{project_table_name}/level/{level}</code>  
+<code>GET /api/v1/projects_similarity_queue/{project_table_name}/level/{level}</code>  
    
 To modify our example request, you’ll need to: 
 
@@ -384,7 +384,7 @@ You can check on the progress by using the Status call example given in the [Che
 ### Request Sample
 ```bash
 curl -X 'GET' \
-  'https://prod.api.mediaviz.ai/api/v1/projects_similarity/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd/level/low' \
+  'https://prod.api.mediaviz.ai/api/v1/projects_similarity_queue/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd/level/low' \
   -H 'accept: application/json' \
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzYzMDMyOX0.RwJF-KLLr8K5JgEtIeFiKWELcv-FDLNzMPHJ2St_wAo'
 ```
@@ -404,7 +404,7 @@ curl -X 'GET' \
 Next, let’s use MediaViz AI to curate the [Top Photos](#) from our Collection. 
 
 To assign each photo an evidence score, call **Request Collection Evidence**.   
-<code>GET /api/v1/projects_evidence/{project_table_name}</code>
+<code>GET /api/v1/projects_evidence_queue/{project_table_name}</code>
 
 To modify our example request, you’ll need to: 
 
@@ -421,7 +421,7 @@ You can check on its progress by using the example given in the [Checking on Run
 ### Request Sample
 ```bash
 curl -X 'GET' \
-  'https://prod.api.mediaviz.ai/api/v1/projects_evidence/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd' \
+  'https://prod.api.mediaviz.ai/api/v1/projects_evidence_queue/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd' \
   -H 'accept: application/json' \
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzYzMDMyOX0.RwJF-KLLr8K5JgEtIeFiKWELcv-FDLNzMPHJ2St_wAo'
 ```
