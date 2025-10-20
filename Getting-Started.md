@@ -35,7 +35,7 @@ I’ll walk you through each step in detail. Let's get started!
 
 ## Prerequisites
 
-You’ll be using cURL to make API calls. You can install it using your system’s package manager or by downloading it from the [official site](https://curl.se/download.html).
+You’ll be using cURL to make API calls. You can install it using your system’s package manager or by downloading it from the [official site](https://curl.se/download.html). Any utility that can make API calls with attached headers and body can be used here.
 
 To upload photos, you’ll be using the MediaViz API Photo Uploader on GitHub. Our Uploader requires [git](https://git-scm.com/) and [Python](https://www.python.org/downloads/) to function. These dependencies can be installed via your system’s package manager or by downloading them from their official sites.
 
