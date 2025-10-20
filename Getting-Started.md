@@ -300,7 +300,7 @@ MEDIAVIZ_COMPANY_ID=8113
 FOLDER_NAME=testpics
 ```
 
-<--![][<img width="856" alt="Screenshot_2025-04-04_at_12 13 53_AM" src="https://github.com/user-attachments/assets/c446030d-0d36-4895-8d38-02010c9e3540" /> -->
+<---![][<img width="856" alt="Screenshot_2025-04-04_at_12 13 53_AM" src="https://github.com/user-attachments/assets/c446030d-0d36-4895-8d38-02010c9e3540" /> --->
 
 **5\. Select which AI model(s) to run on your uploaded photos.** 
 
