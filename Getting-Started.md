@@ -455,7 +455,7 @@ curl -X 'GET' \
 
 ### Response Sample
 ```json
-{  
+  [  
     [  
       1035599  
     ],  
@@ -482,7 +482,6 @@ curl -X 'GET' \
       1035699  
     ]  
   ]  
-}
 ```
 
 
