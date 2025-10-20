@@ -322,7 +322,7 @@ You should see an output message—“Upload successful”—for each photo in t
 
 ## Checking on Run Status
 
-Once the upload is complete, MediaViz AI will need time to run its advanced analysis, which is a system intensive process.
+Once the upload is complete, MediaViz AI will need time to run its advanced analysis, which is a system-intensive process.
 
 To check on the progress of a model run, call **Get Photo Upload Status**.  
 <code>GET /api/v1/photos_project/{table_name}/upload_status/{model_name})</code>
@@ -335,7 +335,7 @@ Following our example request, you’ll need to:
 * Replace a portion of the URL with the model run you’d like to check.   
 * Possible values for the *{model_name}* include: image_comparison_model, blur_model, colors_model, face_recognition_model, feature_extraction_model, image_classification_model, similarity_model, evidence_model.  
   The first six models refer to the initial upload; the latter two will be used in the next section.  
-* If you choose to run multiple models on your Collection, they will complete at different times and should be checked individually as needed. 
+* If you choose to run multiple models on your Collection, they will complete at different times and should be checked individually as needed. Note that in nearly all cases, image_classification_model will be the last of the six prerequisite models to complete.
 
 Following a successful request, a decimal number will be returned representing the percentage completion for the specified run. (For instance, a return value of ‘0.79’ indicates 79% completion, while ‘1’ indicates 100% completion.)
 
@@ -367,7 +367,7 @@ The first step will run [similarity detection](#) to weed out photos that are du
 
 ### Detect Similarity Between Photos
 
-First, let’s remove photos from our Collection that are near duplicates. 
+First, let’s identify photos from our Collection that are near duplicates. 
 
 To run a similarity detection, call **Request Collection Similarity**.   
 <code>GET /api/v1/projects_similarity_queue/{project_table_name}/level/{level}</code>  
@@ -376,11 +376,12 @@ To modify our example request, you’ll need to:
 
 * Provide your refresh token in the Authorization field.  
 * Replace a portion of the URL with your Collection’s unique identifier.  
-* Replace the final part of the URL with one of these values: low, medium, high. 
+* Replace the final part of the URL with one of these values: low, medium, high.
+
+The low/medium/high value refers to how similar the photos in the collection are. We suggest using medium in most cases and high for professional photo albums where there are many near-exact duplicates expected (e.g. portraits).
 
 After a successful response, a [Similarity Detection](#) model run will begin. As with other AI model runs, analysis is a compute-intensive process that will need time to complete. 
 
-You can check on the progress by using the Status call example given in the [Checking on Run Status](#) section above—except this time, pass ‘similarity_model’ as the parameter.
 
 ### Request Sample
 ```bash
@@ -397,6 +398,8 @@ curl -X 'GET' \
   "ok": true  
 }
 ```
+
+You can check on the progress by using the Status call example given in the [Checking on Run Status](#) section above—except this time, pass ‘similarity_model’ as the parameter.
 
 ### Assign Evidence Scores to Photos
 
@@ -438,7 +441,52 @@ curl -X 'GET' \
 
 Finally, now that your uploaded photos have been analyzed by MediaViz AI, it’s time to see the results\!
 
-Since we ran a model to get the [Top Photos](#) in our Collection, let’s see which photos have been automatically curated by MediaViz AI.
+For all collections, the list of photos in a collection can be found by calling **Get Photos from Collection**. <code>GET /api/v1/photos/{table_name}/sort/asc</code>.
+
+This request returns all Photo IDs in a Collection. The IDs can be sorted in this request by passing either 'asc' or 'desc'.
+
+### Request Sample
+```bash
+curl -X 'GET' \
+  'https://api.mediaviz.ai/api/v1/photos/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd/sort/asc' \
+  -H 'accept: application/json' \
+  -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzYzMDMyOX0.RwJF-KLLr8K5JgEtIeFiKWELcv-FDLNzMPHJ2St_wAo'
+```
+
+### Response Sample
+```json
+{  
+    [  
+      1035599  
+    ],  
+    [  
+      1035601  
+    ],  
+    [  
+      1035602  
+    ],  
+    [  
+      1035604  
+    ],  
+    [  
+      1035605  
+    ],  
+    [  
+      1035606  
+    ],  
+    [  
+      1035609  
+    ],  
+    [...]
+    [  
+      1035699  
+    ]  
+  ]  
+}
+```
+
+
+If we ran the Curating model to get the [Top Photos](#) in our Collection, we can also see which photos have been automatically curated by MediaViz AI.
 
 To retrieve the curation results, call **Get Top Photos from Collection**.  
 <code>GET /api/v1/photos_top/{table_name}</code>
@@ -668,7 +716,9 @@ curl -X 'GET' \
 }
 ```
 
-To view which photo ID curated as Best corresponds to which file you’ve uploaded, call **Get Photo from Collection**.  
+## Viewing Individual Photo Analysis Results
+
+To view results for a specific uploaded photo - for example, the one whose photo ID curated as Best - call **Get Photo from Collection**.  
 <code>GET /api/v1/photos/{table_name}/{photo_id}</code>
 
 To follow our example, you’ll need to: 
