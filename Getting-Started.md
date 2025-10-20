@@ -25,8 +25,8 @@ This quick-start guide will help you dive into making calls to the MediaViz API 
 
 Here are the big picture steps to get started on our platform: 
 
-1. Create a new user account associated with a company.  
-2. Request an access token, and use it for all subsequent API calls.  
+1. Create a new user account (and associated company).  
+2. Request an access token associated with your user account, to be used for all subsequent API calls.  
 3. Create a Collection.  
 4. Upload photos to the Collection and run AI analysis.  
 5. View results to see the curated Top Photos.
