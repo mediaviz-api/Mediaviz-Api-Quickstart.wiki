@@ -151,7 +151,7 @@ In order to upload photos, you’ll need to create a new Collection (project) to
 A **Collection** on our platform refers to a container that represents a single photo collection. **Collections contain photos and belong to system users.**
 
 
-## ![][<img width="1407" alt="Screenshot_2025-04-04_at_1 29 01_AM" src="https://github.com/user-attachments/assets/b29fc8cd-b092-4467-9a99-61afb3aacad2" />]
+## !<img width="1407" alt="Screenshot_2025-04-04_at_1 29 01_AM" src="https://github.com/user-attachments/assets/b29fc8cd-b092-4467-9a99-61afb3aacad2" />]
 
 **Most API calls (retrieving photos, running AI models, and so on) are performed at the Collection level.** 
 
