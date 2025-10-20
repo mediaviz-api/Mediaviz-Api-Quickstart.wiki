@@ -65,14 +65,14 @@ A successful response will:
 * Send an email verification. Clicking the email link will verify your account.  
 * Return a unique user ID and company ID.   
   Record these numeric IDs, as you’ll need them for subsequent API calls.  
-  A successful login will also return the user ID.
+  The user ID will also be returned with each successful login (see Authenticating and Access Tokens below).
 
 ### Request Sample
 
 #### 
 ```bash
 curl -X 'POST' \
-  'https://prod.api.mediaviz.ai/api/v1/users/new_company' \
+  'https://api.mediaviz.ai/api/v1/users/new_company' \
   -H 'accept: application/json' \
   -H 'Content-Type: application/json' \
   -d '{  
@@ -104,6 +104,8 @@ curl -X 'POST' \
 }
 ```
 
+If you intend to instead create a new user for an existing company, the request format is similar - it will exclude the "company" piece, and instead provide an additional parameter "company_id" under the "user" section. This request must be made by a user who has sufficient permissions to create users at the provided company; the user who originally created and thus "owns" the company in our system has those permissions. The identity of the requesting user is indicated by providing their authentication token as detailed in the below section.
+
 ## Authenticating and Access Tokens
 
 Now that you’ve created an account, you’ll need to log in to use the MediaViz platform. 
@@ -124,7 +126,7 @@ A successful log in will return an access token, a refresh token, and your uniqu
 
 ```bash
 curl -X 'POST' \  
-  'https://prod.api.mediaviz.ai/api/v1/token/' \  
+  'https://api.mediaviz.ai/api/v1/token/' \  
   -H 'accept: application/json' \  
   -H 'Content-Type: application/x-www-form-urlencoded' \  
   -d 'grant_type=&username=myemail%40example.com&password=myPassword1!&scope=&client_id=&client_secret='
@@ -171,7 +173,7 @@ For instance, the identifier may resemble this: *z-photos-8113-e603de61-da0b-4af
 ### Request Sample
 ```bash
 curl -X 'POST' \  
-  'https://prod.api.mediaviz.ai/api/v1/projects/' \  
+  'https://api.mediaviz.ai/api/v1/projects/' \  
   -H 'accept: application/json' \  
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciviJIUzI1NiJ8.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzQ3MjQ5MH0.vu_KHS_lM3Q6KOA61tE4pf2dtwbnhX4uyXcoQMD0_Fo' \  
   -H 'Content-Type: application/json' \  
@@ -341,7 +343,7 @@ Following a successful request, a decimal number will be returned representing t
 ### Request Sample
 ```bash
 curl -X 'GET' \
-  'https://prod.api.mediaviz.ai/api/v1/photos_project/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd/upload_status/image_classification_model' \
+  'https://api.mediaviz.ai/api/v1/photos_project/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd/upload_status/image_classification_model' \
   -H 'accept: application/json' \
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzYzMDMyOX0.RwJF-KLLr8K5JgEtIeFiKWELcv-FDLNzMPHJ2St_wAo'
 ```
@@ -384,7 +386,7 @@ You can check on the progress by using the Status call example given in the [Che
 ### Request Sample
 ```bash
 curl -X 'GET' \
-  'https://prod.api.mediaviz.ai/api/v1/projects_similarity_queue/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd/level/low' \
+  'https://api.mediaviz.ai/api/v1/projects_similarity_queue/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd/level/low' \
   -H 'accept: application/json' \
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzYzMDMyOX0.RwJF-KLLr8K5JgEtIeFiKWELcv-FDLNzMPHJ2St_wAo'
 ```
@@ -421,7 +423,7 @@ You can check on its progress by using the example given in the [Checking on Run
 ### Request Sample
 ```bash
 curl -X 'GET' \
-  'https://prod.api.mediaviz.ai/api/v1/projects_evidence_queue/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd' \
+  'https://api.mediaviz.ai/api/v1/projects_evidence_queue/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd' \
   -H 'accept: application/json' \
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzYzMDMyOX0.RwJF-KLLr8K5JgEtIeFiKWELcv-FDLNzMPHJ2St_wAo'
 ```
@@ -452,7 +454,7 @@ A successful request will return a list of Best 15%, Middle 70%, and Worst 15% p
 ### Request Sample
 ```bash
 curl -X 'GET' \
-  'https://prod.api.mediaviz.ai/api/v1/photos_top/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd' \
+  'https://api.mediaviz.ai/api/v1/photos_top/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd' \
   -H 'accept: application/json' \
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzYzMDMyOX0.RwJF-KLLr8K5JgEtIeFiKWELcv-FDLNzMPHJ2St_wAo'
 ```
@@ -681,7 +683,7 @@ A successful request will return the photo’s uploaded filename, its original m
 ### Request Sample
 ```bash
 curl -X 'GET' \
-  'https://prod.api.mediaviz.ai/api/v1/photos/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd/1035654' \
+  'https://api.mediaviz.ai/api/v1/photos/z-photos-8113-e603de61-da0b-4afe-ba3d-c32658e336fd/1035654' \
   -H 'accept: application/json' \
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzYzMDMyOX0.RwJF-KLLr8K5JgEtIeFiKWELcv-FDLNzMPHJ2St_wAo'
 ```
