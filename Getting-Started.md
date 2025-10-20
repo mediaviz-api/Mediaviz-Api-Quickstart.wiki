@@ -127,9 +127,8 @@ A successful log in will return an access token, a refresh token, and your uniqu
 ```bash
 curl -X 'POST' \  
   'https://api.mediaviz.ai/api/v1/token/' \  
-  -H 'accept: application/json' \  
-  -H 'Content-Type: application/x-www-form-urlencoded' \  
-  -d 'grant_type=&username=myemail%40example.com&password=myPassword1!&scope=&client_id=&client_secret='
+  -F 'username="myemail@example.com"' \
+  -F 'password="myPassword1\!"'
 ```
 
 ### Response Sample
