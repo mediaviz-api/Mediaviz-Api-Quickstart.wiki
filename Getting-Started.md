@@ -235,7 +235,7 @@ Okay, now we’re ready to upload photos and analyze them with MediaViz AI\!
 **1\. Download the MediaViz API Photo Uploader.**
 
 Download our repository from GitHub:  
-git clone [https://github.com/imaige/MediaViz-API-Photo-Uploader](https://github.com/imaige/MediaViz-API-Photo-Uploader)
+git clone [https://github.com/mediaviz-api/Mediaviz-Api-Quickstart](https://github.com/mediaviz-api/Mediaviz-Api-Quickstart)
 
 **2\. Select Photos**
 
@@ -249,7 +249,7 @@ Or, you can accomplish this using a graphical file explorer by dragging your fol
 **3\. Install dependencies.**
 
 Enter the directory:   
-<code>cd MediaViz-API-Photo-Uploader</code>
+<code>cd MediaViz-API-Quickstart</code>
 
 Start a Python virtual environment:  
 <code>python -m venv venv </code>
@@ -259,7 +259,7 @@ Install requirements:
 <code>pip install -r requirements.txt</code>
 
 **These instructions assume you’re using Python 3\.**  
-Alternatively, if you’re still on Python 2, please visit [our GitHub](https://github.com/imaige/MediaViz-API-Photo-Uploader) to get a setup script for Python 2\.
+Alternatively, if you’re still on Python 2, please visit [our GitHub](https://github.com/imaige/MediaViz-API-Quickstart) to get a setup script for Python 2\.
 
 **4\. Create a file containing your upload details.** 
 
