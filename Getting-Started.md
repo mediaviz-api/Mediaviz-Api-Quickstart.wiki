@@ -369,7 +369,62 @@ The first step will run [similarity detection](#) to weed out photos that are du
 
 First, let’s identify photos from our Collection that are near duplicates. 
 
-To run a similarity detection, call **Request Collection Similarity**.   
+Before similarity detection - or any full-collection summary models - can be run, we must first create a Run. To do this, call **Create Project Run**.
+<code>POST /api/v1/runs/</code>
+
+The Create Project Run request must include the full list of preliminary models that were run and summary models that are to be requested, as well as the level (low/medium/high) to be requested for Similarity.
+
+If you would like to request Evidence (photo curation), **inclusion of the "evidence_model" selector string in the Run creation will ensure that Similarity Model will automatically trigger this process once it successfully completes**.
+
+The model name strings listed below must be provided exactly as in the below example without typos for the Run to register their presence.
+
+### Request Sample
+```bash
+curl -X 'POST' \  
+  'https://api.mediaviz.ai/api/v1/runs/' \  
+  -H 'accept: application/json' \  
+  -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciviJIUzI1NiJ8.eyJ1c2VyX2lkIjoiODUwNyIsImV4cCI6MTc0MzQ3MjQ5MH0.vu_KHS_lM3Q6KOA61tE4pf2dtwbnhX4uyXcoQMD0_Fo' \  
+  -H 'Content-Type: application/json' \  
+  -d '{  
+  "project_id": "e603de61-da0b-4afe-ba3d-c32658e336fd",
+  "models": [
+      "blur_model",
+      "colors_model",
+      "face_recognition_model",
+      "feature_extraction_model",
+      "image_classification_model",
+      "similarity_model",
+      "evidence_model"
+  ],
+  "similarity_level": "medium"
+}'
+```
+
+### Response Sample
+
+```json
+{  
+  "project_id": "e603de61-da0b-4afe-ba3d-c32658e336fd",
+  "project_run_index": 1,
+  "models": [
+      "blur_model",
+      "colors_model",
+      "face_recognition_model",
+      "feature_extraction_model",
+      "image_classification_model",
+      "similarity_model",
+      "evidence_model"
+  ],
+  "active": true,
+  "name": null,
+  "similarity_level": "medium",
+  "normalize": true,
+  "id": 40301,
+  "run_date": "2025-10-27T14:43:14.760802Z"
+}
+```
+
+To run a similarity detection, once a Run has been created, call **Request Collection Similarity**.   
 <code>GET /api/v1/projects_similarity_queue/{project_table_name}/level/{level}</code>  
    
 To modify our example request, you’ll need to: 
@@ -404,6 +459,8 @@ You can check on the progress by using the Status call example given in the [Che
 ### Assign Evidence Scores to Photos
 
 >**Note**: You may only initiate a Request Evidence model run after the Similarity Detection model run is complete (see previous section). [View the run status](#), and check if the response == 1.
+
+>**Note 2**: If you successfully created a Run above that includes "evidence_model", the Similarity Model will automatically trigger curation using the Evidence Model. As such, you can skip this section.
 
 Next, let’s use MediaViz AI to curate the [Top Photos](#) from our Collection. 
 
