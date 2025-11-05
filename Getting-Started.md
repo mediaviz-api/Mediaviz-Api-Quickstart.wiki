@@ -54,6 +54,7 @@ Following the example, you’ll need to provide the user’s:
 * Email address  
 * Password desired  
 * Company name
+* Account type - set this to 3 for this Create New User and Company endpoint
 
 **Notes on password creation:**
 
@@ -104,7 +105,7 @@ curl -X 'POST' \
 }
 ```
 
-If you intend to instead create a new user for an existing company, the request format is similar - it will exclude the "company" piece, and instead provide an additional parameter "company_id" under the "user" section. This request must be made by a user who has sufficient permissions to create users at the provided company; the user who originally created and thus "owns" the company in our system has those permissions. The identity of the requesting user is indicated by providing their authentication token as detailed in the below section.
+If you intend to instead create a new user for an existing company, the request format is similar - it will exclude the "company" piece, and instead provide an additional parameter "company_id" under the "user" section. It will also use an account_type value of 1 (standard user) or 2 (company admin) instead of 3. This request must be made by a user who has sufficient permissions to create users at the provided company; the user who originally created and thus "owns" the company in our system has those permissions. The identity of the requesting user is indicated by providing their authentication token as detailed in the below section.
 
 ## Authenticating and Access Tokens
 
