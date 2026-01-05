@@ -335,7 +335,7 @@ Following our example request, you’ll need to:
 * Provide your refresh token in the authorization field.  
 * Replace a portion of the URL with your Collection’s unique identifier.  
 * Replace a portion of the URL with the model run you’d like to check.   
-* Possible values for the *{model_name}* include: image_comparison_model, blur_model, colors_model, face_recognition_model, feature_extraction_model, image_classification_model, similarity_model, evidence_model.  
+* Possible values for the *{model_name}* include: image_comparison_model, blur_model, colors_model, face_recognition_model, image_classification_model, similarity_model, evidence_model.  
   The first six models refer to the initial upload; the latter two will be used in the next section.  
 * If you choose to run multiple models on your Collection, they will complete at different times and should be checked individually as needed. Note that in nearly all cases, image_classification_model will be the last of the six prerequisite models to complete.
 
@@ -389,16 +389,15 @@ curl -X 'POST' \
   -H 'Content-Type: application/json' \  
   -d '{  
   "project_id": "e603de61-da0b-4afe-ba3d-c32658e336fd",
-  "models": [
-      "blur_model",
-      "colors_model",
-      "face_recognition_model",
-      "feature_extraction_model",
-      "image_classification_model",
-      "similarity_model",
-      "evidence_model"
-  ],
-  "similarity_level": "medium"
+  "blur_model": true,
+  "colors_model": true,
+  "face_recognition_model": true,
+  "image_classification_model": true,
+  "similarity_model": true,
+  "evidence_model": true,
+  "personhood_model": false,
+  "similarity_level": "medium",
+  "normalize": false
 }'
 ```
 
@@ -412,7 +411,6 @@ curl -X 'POST' \
       "blur_model",
       "colors_model",
       "face_recognition_model",
-      "feature_extraction_model",
       "image_classification_model",
       "similarity_model",
       "evidence_model"
@@ -420,7 +418,7 @@ curl -X 'POST' \
   "active": true,
   "name": null,
   "similarity_level": "medium",
-  "normalize": true,
+  "normalize": false,
   "id": 40301,
   "run_date": "2025-10-27T14:43:14.760802Z"
 }
