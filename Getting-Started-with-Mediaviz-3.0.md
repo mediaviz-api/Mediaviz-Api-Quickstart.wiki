@@ -184,7 +184,7 @@ curl -X 'POST' \
 Once you’ve created a Collection, you’re now ready to upload photos for MediaViz AI analysis. 
 
 **Uploading photos is always done in tandem with running models.** For your collection, in order to get the request format for your photo uploads, use this endpoint:
-<code>POST @router.get("/project_outcome/{project_table_name}") </code>
+<code>GET https://api.mediaviz.ai/v1/project_outcome/{project_table_name} </code>
 The response for this will be the format, including request headers and body, that you will use to send your photos.
 
 This format can be used by adding your photo in Base64 format, downscaled to 256 x 256 pixels (or smaller), and sending a request to:
