@@ -12,7 +12,7 @@ Welcome to the MediaViz API! This guide helps you get started with photo uploads
 4. [Create Collection](#create-collection)
 5. [Upload Photos](#uploading-photos)
 6. [Mark Upload Complete](#mark-photo-upload-complete)
-7. [Check Model Run Status](#checking-on-run-status)
+7. [Check Model Run Status](#check-on-run-status)
 8. [View Analysis Results](#viewing-photo-analysis-results)
 
 This quick-start guide will help you dive into making calls to the MediaViz API so that you can start using MediaViz AI photo curation.
