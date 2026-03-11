@@ -1,4 +1,5 @@
 * [Overview](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Overview)
 * [Getting Started](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Getting-Started)
+* [Getting Started with MediaViz 3.0](https://github.com/mediaviz-api/Mediaviz-Api-Quickstart/wiki/Getting-Started-with-Mediaviz-3.0)
 * [Key Concepts](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/Key-Concepts)
 * [REFERENCE](https://github.com/mediaviz-api/mediaviz-api-quickstart/wiki/REFERENCE)
