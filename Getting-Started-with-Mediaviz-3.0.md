@@ -196,7 +196,8 @@ You are welcome to loop over your photos and send to this endpoint however you p
 
 When all photos in your Collection are uploaded, you must send a request to MediaViz to mark the upload complete. This is required to trigger automated status reporting as well as summary analysis models.
 
-This is done by sending the following request
+This is done by sending the following request:
+
 <code>POST https://api.mediaviz.ai/v1/project/{project_table_name}/upload_complete/</code>
 
 ## Check on Run Status
@@ -204,7 +205,7 @@ This is done by sending the following request
 Once photo upload is marked complete, you can check on the run status using endpoint:
 <code>GET https://api.mediaviz.ai/v1/project/status/{project_table_name}</code>
 
-The output of this request contains an overall progress percentage; this reflects the type of processing (outcomes & models) requested for your project. It also contains completion status of each individual piece of the process:
+The output of this request contains an overall progress percentage, which is based on the type of processing (outcomes & models) requested for your project. It also contains completion status of each individual piece of the process:
 ```json
 {
     "progress_percentage": 0.525,
